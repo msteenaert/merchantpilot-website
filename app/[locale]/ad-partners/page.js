@@ -76,12 +76,9 @@ export default async function AdPartners({ params }) {
                 </div>
                 <h3>{x.role}</h3>
                 <p className="ap-mb">{a.mediaBuyer}</p>
-                {deal[x.id] && (
-                  <div className="ap-deal">
-                    <div className="ap-was"><span>{t.was}</span><s>{deal[x.id].was[0]}</s><em>{deal[x.id].was[1]}</em><i>{deal[x.id].was[2]}</i></div>
-                    <div className="ap-now"><span>{t.now}</span><b>{deal[x.id].now[0]}</b><em>{deal[x.id].now[1]}</em><i>{deal[x.id].now[2]}</i></div>
-                  </div>
-                )}
+                <p className="ap-tx">{x.text}</p>
+                <ul className="ap-bl">{x.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
+                <div className="ap-adv"><span>{a.discountLabel}</span><b>{a.discount}</b></div>
                 <Cta className="btn btn-d" href={waLink(locale, a.waIntro(x.name))}>{a.button}</Cta>
               </article>
             ))}
