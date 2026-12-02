@@ -1,5 +1,5 @@
 import { pricing } from "@/lib/pages";
-import { money, waLink, payLink } from "@/lib/site";
+import { money, waLink, payLink, PROMO, promoActive } from "@/lib/site";
 import TrustRow from "@/components/TrustRow";
 import Faq from "@/components/Faq";
 import WhoBadge from "@/components/WhoBadge";
@@ -12,6 +12,8 @@ export async function generateMetadata({ params }) {
   const { locale } = await params;
   return { title: locale === "nl" ? "Diensten en prijzen | MerchantPilot" : "Services and pricing | MerchantPilot" };
 }
+
+export const revalidate = 300;
 
 export default async function Pricing({ params }) {
   const { locale } = await params;
@@ -48,17 +50,25 @@ export default async function Pricing({ params }) {
                 <div className="pk-g">
                   {g.items.map((it) => (
                     <article className="pk" id={it.id} key={it.id}>
+                      {promoActive(locale, it.id) && <span className="pk-promo">Actie t/m {PROMO.untilLabel}</span>}
                       <span className="pk-fee">{it.fee}</span>
                       <h3>{it.title}</h3>
+                      {promoActive(locale, it.id) ? (
+                        <div className="pk-price">
+                          <s className="pk-old">{money(locale, it.price)}</s> {money(locale, PROMO.priceIncl)}
+                          <small>incl. btw, alleen deze week</small>
+                        </div>
+                      ) : (
                       <div className="pk-price">
                         {it.custom ? it.custom : <>{it.from ? <span style={{ fontSize: "1.1rem", fontWeight: 700 }}>{locale === "nl" ? "Vanaf " : "From "}</span> : null}{money(locale, it.price)}</>}
                         {!it.custom && <small>{it.monthly ? p.month : p.excl}</small>}
                       </div>
+                      )}
                       <div className="pk-tags">{it.tags.map((t) => <span key={t}>{t}</span>)}</div>
                       <p className="pk-desc">{it.desc}</p>
                       <div className="pk-time"><span>{p.time}</span><b>{it.time}</b></div>
                       <div className="pk-btns">
-                        {it.cta === "pay" && <Cta className="btn btn-d" href={payLink(locale, it.price, ask(it))}>{p.pay}</Cta>}
+                        {it.cta === "pay" && <Cta className="btn btn-d" href={promoActive(locale, it.id) ? PROMO.link : payLink(locale, it.price, ask(it))}>{p.pay}</Cta>}
                         {it.cta !== "pay" && <Cta className="btn btn-d" href={ask(it)}>{p.ask}</Cta>}
                       </div>
                       <div className="pk-inc"><b>{p.includes}</b><ul>{it.includes.map((x) => <li key={x}>{x}</li>)}</ul></div>
