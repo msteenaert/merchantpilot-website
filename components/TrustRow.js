@@ -5,7 +5,7 @@ export default function TrustRow({ line, sub }) {
     <div className="trust">
       <div className="av">
         {TRUST.initials.map((x, i) => (
-          <span key={i}>{TRUST.photos[i] ? <img src={TRUST.photos[i]} alt="" /> : x}</span>
+          <span key={i}>{TRUST.headerPhotos[i] ? <img src={TRUST.headerPhotos[i]} alt="" /> : x}</span>
         ))}
       </div>
       <div>
