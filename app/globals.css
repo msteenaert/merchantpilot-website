@@ -588,3 +588,5 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 
 .pk-promo{display:inline-block;background:#E9FBF6;color:var(--mint-d);font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px;margin-bottom:8px;width:fit-content}
 .pk-old{font-size:1.2rem;color:var(--mute);font-weight:600}
+
+.pk-price .pk-old{display:block;font-size:1.05rem;line-height:1.2;margin-bottom:2px}.pk-price .pk-new{display:block}
