@@ -495,8 +495,7 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 .fp-l{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:8px}.fp-l li{padding-left:26px;position:relative;font-size:.96rem}.fp-l li:before{content:"✓";position:absolute;left:0;color:var(--mint-d);font-weight:800}
 .fp-t{margin-top:auto;padding-top:6px;font-size:.88rem;color:var(--mute)}.fp-t b{color:var(--ink)}
 .fp .btn{text-align:center}
-#packages .tabs{justify-content:center}
-#packages .pk-note{text-align:center;margin-left:auto;margin-right:auto}
+#packages .pk-note{text-align:left;margin-left:0;margin-right:0}
 
 .fh-g{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 @media(max-width:900px){.fh-g{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.fh-g{grid-template-columns:1fr}}
@@ -591,12 +590,14 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 
 .pk-price .pk-old{display:block;font-size:1.05rem;line-height:1.2;margin-bottom:2px}.pk-price .pk-new{display:block}
 
-#packages .tabs{gap:0;margin:0 0 28px;border-bottom:1px solid var(--line);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:center}
+#packages .tabs{gap:0;margin:0 0 28px;border-bottom:1px solid var(--line);flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}
 #packages .tabs::-webkit-scrollbar{display:none}
-#packages .tab{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:12px 22px 14px;margin-bottom:-1px;white-space:nowrap;color:var(--mute)}
+#packages .tab{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;padding:12px 22px 14px 0;margin-right:22px;margin-bottom:-1px;white-space:nowrap;color:var(--mute)}
 #packages .tab .tab-t{font-size:1rem;font-weight:700}
 #packages .tab .tab-s{font-size:.78rem;font-weight:500;color:var(--mute)}
 #packages .tab.on{background:none;color:var(--ink);border-bottom-color:var(--mint-d)}
 #packages .tab.on .tab-t{color:var(--ink)}
 #packages .tab:hover .tab-t{color:var(--ink)}
 @media(max-width:820px){#packages .tabs{justify-content:flex-start}#packages .tab{padding:10px 16px 12px}}
+
+.pk-price .pk-old{display:inline;font-size:1.15rem;margin:0 0 0 8px;font-weight:600;color:var(--mute);letter-spacing:0}.pk-price .pk-new{display:inline}
