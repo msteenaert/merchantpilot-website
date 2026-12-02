@@ -43,7 +43,7 @@ export default async function Pricing({ params }) {
       <section id="packages">
         <div className="w">
           <div className="head"><h2>{p.packagesTitle}</h2></div>
-          <Tabs labels={p.groups.map((g) => g.title)} ids={p.groups.map((g) => g.items.map((i) => i.id).join(" "))}>
+          <Tabs labels={p.groups.map((g) => g.title)} subs={p.groups.map((g) => g.sub)} ids={p.groups.map((g) => g.items.map((i) => i.id).join(" "))}>
             {p.groups.map((g, gi) => (
               <div key={gi}>
                 <p className="pk-note">{g.text}</p>
