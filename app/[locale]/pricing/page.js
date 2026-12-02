@@ -55,8 +55,8 @@ export default async function Pricing({ params }) {
                       <h3>{it.title}</h3>
                       {promoActive(locale, it.id) ? (
                         <div className="pk-price">
-                          <s className="pk-old">{money(locale, it.price)}</s> {money(locale, PROMO.priceIncl)}
-                          <small>incl. btw, alleen deze week</small>
+                          <s className="pk-old">{money(locale, it.price)}</s> {money(locale, PROMO.price)}
+                          <small>excl. btw, alleen deze week</small>
                         </div>
                       ) : (
                       <div className="pk-price">
