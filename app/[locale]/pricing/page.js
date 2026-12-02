@@ -50,20 +50,18 @@ export default async function Pricing({ params }) {
                 <div className="pk-g">
                   {g.items.map((it) => (
                     <article className="pk" id={it.id} key={it.id}>
-                      {promoActive(locale, it.id) && <span className="pk-promo">Actie t/m {PROMO.untilLabel}</span>}
-                      <span className="pk-fee">{it.fee}</span>
+                      <span className="pk-fee">{promoActive(locale, it.id) ? `Weekactie t/m ${PROMO.untilLabel}` : it.fee}</span>
                       <h3>{it.title}</h3>
-                      {promoActive(locale, it.id) ? (
-                        <div className="pk-price">
-                          <s className="pk-old">{money(locale, it.price)}</s> {money(locale, PROMO.price)}
-                          <small>incl. btw, alleen deze week</small>
-                        </div>
-                      ) : (
                       <div className="pk-price">
-                        {it.custom ? it.custom : <>{it.from ? <span style={{ fontSize: "1.1rem", fontWeight: 700 }}>{locale === "nl" ? "Vanaf " : "From "}</span> : null}{money(locale, it.price)}</>}
-                        {!it.custom && <small>{it.monthly ? p.month : p.excl}</small>}
+                        {promoActive(locale, it.id) ? (
+                          <>{money(locale, PROMO.priceKey)}<small>incl. btw · <s>{money(locale, it.price)} excl. btw</s></small></>
+                        ) : (
+                          <>
+                            {it.custom ? it.custom : <>{it.from ? <span style={{ fontSize: "1.1rem", fontWeight: 700 }}>{locale === "nl" ? "Vanaf " : "From "}</span> : null}{money(locale, it.price)}</>}
+                            {!it.custom && <small>{it.monthly ? p.month : p.excl}</small>}
+                          </>
+                        )}
                       </div>
-                      )}
                       <div className="pk-tags">{it.tags.map((t) => <span key={t}>{t}</span>)}</div>
                       <p className="pk-desc">{it.desc}</p>
                       <div className="pk-time"><span>{p.time}</span><b>{it.time}</b></div>
