@@ -325,11 +325,11 @@ section{padding-top:72px;padding-bottom:72px}.head{margin-bottom:36px}
 .ah-ln line{stroke:rgba(102,217,193,.55);stroke-width:.5;stroke-dasharray:1.6 1.6;animation:ahd 2.4s linear infinite}
 @keyframes ahd{to{stroke-dashoffset:-6.4}}
 .ah-t{position:absolute;width:33%;min-width:132px;box-sizing:border-box;background:#fff;color:var(--navy);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.3)}
-.ah-t1{left:1%;top:3%}.ah-t2{right:1%;top:3%}.ah-t3{left:50%;bottom:1%;transform:translateX(-50%)}
+.ah-t1{left:1%;top:3%}.ah-t2{right:1%;top:3%}.ah-t3{left:1%;bottom:1%}.ah-t4{right:1%;bottom:1%}
 .ah-lg{height:58px;width:100%;display:flex;align-items:center;justify-content:center}
 .ah-lg img{display:block;height:auto;width:auto;max-height:52px;max-width:90%;object-fit:contain}
 .ah-tg{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint-d)}
-.ah-hub{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:138px;height:138px;border-radius:50%;background:var(--navy2);border:2px solid var(--mint);box-shadow:0 0 0 10px rgba(102,217,193,.1),0 0 50px rgba(102,217,193,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
+.ah-hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:138px;height:138px;border-radius:50%;background:var(--navy2);border:2px solid var(--mint);box-shadow:0 0 0 10px rgba(102,217,193,.1),0 0 50px rgba(102,217,193,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
 .ah-hub b{font-size:.92rem;line-height:1.15}.ah-hub small{font-size:.72rem;color:var(--mint)}
 @media(max-width:900px){.ah{padding:44px 0 52px}.ah-g{grid-template-columns:1fr;gap:28px}.ah-v{margin:0 auto;max-width:420px;aspect-ratio:1/1.05}.ah-hub{width:112px;height:112px}.ah-hub b{font-size:.8rem}.ah-hub small{font-size:.62rem}.ah-t{width:38%;min-width:0;padding:10px 8px;gap:4px;border-radius:14px}.ah-lg{height:42px}.ah-lg img{max-height:38px}.ah-tg{font-size:.62rem}.ah-b .btn{width:100%}}
 .ap-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}

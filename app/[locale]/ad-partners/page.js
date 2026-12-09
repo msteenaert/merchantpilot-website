@@ -55,8 +55,8 @@ export default async function AdPartners({ params }) {
             <TrustRow line={c.hero.trustLine} sub={c.hero.trustSub} />
           </div>
           <div className="ah-v">
-            <svg className="ah-ln" viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="13" x2="50" y2="43" /><line x1="82" y1="13" x2="50" y2="43" /><line x1="50" y1="80" x2="50" y2="43" /></svg>
-            {a.channels.slice(0, 3).map(([id, name, tag], i) => (
+            <svg className="ah-ln" viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="13" x2="50" y2="46" /><line x1="82" y1="13" x2="50" y2="46" /><line x1="18" y1="79" x2="50" y2="46" /><line x1="82" y1="79" x2="50" y2="46" /></svg>
+            {a.channels.slice(0, 4).map(([id, name, tag], i) => (
               <div className={"ah-t ah-t" + (i + 1)} key={id}>
                 <div className="ah-lg"><img src={logo(id)} alt={name} /></div>
                 <div className="ah-tg">{tag}</div>
