@@ -29,6 +29,8 @@ const deals = (l) => {
     pinterest: std,
   };
 };
+// Partners with their own landing page for MerchantPilot clients: the button goes there instead of WhatsApp.
+const partnerLink = { ecomflows: "https://www.ecomflows.io/partners/merchantpilot" };
 const logo = (id) => `/logos/${id === "google" ? "google-ads" : id}.png`;
 
 export default async function AdPartners({ params }) {
@@ -78,7 +80,7 @@ export default async function AdPartners({ params }) {
                 <p className="ap-mb">{a.mediaBuyer}</p>
                 <ul className="ap-bl">{x.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
                 <div className="ap-adv"><span>{a.discountLabel}</span><b>{a.discount}</b></div>
-                <Cta className="btn btn-d" href={waLink(locale, a.waIntro(x.name))}>{a.button}</Cta>
+                <Cta className="btn btn-d" href={partnerLink[x.id] || waLink(locale, a.waIntro(x.name))}>{a.button}</Cta>
               </article>
             ))}
           </div>
