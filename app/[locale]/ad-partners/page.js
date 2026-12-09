@@ -11,7 +11,7 @@ export async function generateMetadata({ params }) {
   return { title: locale === "nl" ? "Advertentiepartners | MerchantPilot" : "Ad partners | MerchantPilot" };
 }
 
-const agency = { google: "/agencies/storm.png", meta: "/agencies/mediagrow.png", pinterest: "/agencies/ps.png" };
+const agency = { google: "/agencies/storm.png", meta: "/agencies/mediagrow.png", pinterest: "/agencies/ps.png", ecomflows: "/agencies/ecomflows.png" };
 // Deal blocks per partner. Google (Storm) is real; Meta and Pinterest still use placeholder numbers.
 const P = {
   en: { was: "Normally", now: "Via MerchantPilot", month: "per month", fee: "+ 8% ad fee" },
