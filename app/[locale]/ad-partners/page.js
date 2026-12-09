@@ -5,6 +5,7 @@ import TrustRow from "@/components/TrustRow";
 import Faq from "@/components/Faq";
 import WhoBadge from "@/components/WhoBadge";
 import Cta from "@/components/Cta";
+import Slider from "@/components/Slider";
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -69,7 +70,7 @@ export default async function AdPartners({ params }) {
       <section className="soft" id="partners">
         <div className="w">
           <div className="head"><h2>{a.partnersTitle}</h2><p>{a.partnersText}</p></div>
-          <div className="ap-g">
+          <Slider className="ap-g">
             {a.partners.map((x) => (
               <article className="ap-c" key={x.id}>
                 <div className="ap-top">
@@ -83,7 +84,7 @@ export default async function AdPartners({ params }) {
                 <Cta className="btn btn-d" href={partnerLink[x.id] || waLink(locale, a.waIntro(x.name))}>{a.button}</Cta>
               </article>
             ))}
-          </div>
+          </Slider>
         </div>
       </section>
 
