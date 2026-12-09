@@ -71,7 +71,7 @@ export default async function AdPartners({ params }) {
             {a.partners.map((x) => (
               <article className="ap-c" key={x.id}>
                 <div className="ap-top">
-                  <div className="ap-lg"><img src={agency[x.id]} alt={x.name + " partner"} /></div>
+                  <div className="ap-lg">{agency[x.id] ? <img src={agency[x.id]} alt={x.name + " partner"} /> : <span className="ap-wm">{x.name}</span>}</div>
                   <span className="ap-r">{x.tag}</span>
                 </div>
                 <h3>{x.role}</h3>
