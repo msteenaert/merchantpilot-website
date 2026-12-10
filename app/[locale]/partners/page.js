@@ -2,7 +2,6 @@ import { partners } from "@/lib/partners";
 import { money, commission } from "@/lib/site";
 import PartnerForm from "@/components/PartnerForm";
 import PartnerPortal from "@/components/PartnerPortal";
-import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
 import PartnerStrip from "@/components/PartnerStrip";
@@ -78,13 +77,6 @@ export default async function Partners({ params }) {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="soft">
-        <div className="w">
-          <div className="head c"><h2>{p.faqTitle}</h2></div>
-          <Faq items={p.faq} />
         </div>
       </section>
 
