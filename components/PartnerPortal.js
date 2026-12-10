@@ -64,7 +64,7 @@ export default function PartnerPortal({ locale }) {
     const f = Object.fromEntries(new FormData(e.currentTarget).entries());
     try {
       const res = await fetch("/api/partner-stats", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ code: f.code, key: f.key }) });
-      if (res.status === 401) { setState("bad"); return; }
+      if (res.status === 401) { const j = await res.json().catch(() => ({})); setState(j.error === "admin_key_missing" ? "nokey" : "bad"); return; }
       if (!res.ok) throw new Error("bad");
       setData(await res.json());
       setState("ok");
@@ -79,6 +79,7 @@ export default function PartnerPortal({ locale }) {
           <label>{t.key}<input name="key" type="password" required maxLength={200} autoComplete="current-password" /></label>
           <button className="btn btn-d" type="submit" disabled={state === "busy"}>{state === "busy" ? t.busy : t.btn}</button>
           {state === "bad" && <div className="msg err" role="alert">{t.bad}</div>}
+          {state === "nokey" && <div className="msg err" role="alert">De site ziet PARTNER_ADMIN_KEY niet (variabele ontbreekt of is nog niet gedeployed).</div>}
           {state === "err" && <div className="msg err" role="alert">{t.err}</div>}
         </form>
       )}

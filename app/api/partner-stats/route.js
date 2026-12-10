@@ -49,6 +49,7 @@ export async function POST(req) {
   if (!supabase) return NextResponse.json({ error: "not_configured" }, { status: 503 });
 
   const adminKey = (process.env.PARTNER_ADMIN_KEY || "").trim();
+  if (code === "admin" && !adminKey) return NextResponse.json({ error: "admin_key_missing" }, { status: 401 });
   const isAdmin = code === "admin" && adminKey && same(key, adminKey);
 
   if (isAdmin) {
