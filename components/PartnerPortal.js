@@ -76,7 +76,7 @@ export default function PartnerPortal({ locale }) {
       {state !== "ok" && (
         <form className="pp-f" onSubmit={onSubmit}>
           <label>{t.code}<input name="code" required maxLength={40} autoComplete="username" /></label>
-          <label>{t.key}<input name="key" type="password" required maxLength={100} autoComplete="current-password" /></label>
+          <label>{t.key}<input name="key" type="password" required maxLength={200} autoComplete="current-password" /></label>
           <button className="btn btn-d" type="submit" disabled={state === "busy"}>{state === "busy" ? t.busy : t.btn}</button>
           {state === "bad" && <div className="msg err" role="alert">{t.bad}</div>}
           {state === "err" && <div className="msg err" role="alert">{t.err}</div>}

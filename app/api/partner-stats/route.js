@@ -41,14 +41,14 @@ export async function POST(req) {
   let body;
   try { body = await req.json(); } catch { return NextResponse.json({ error: "bad_json" }, { status: 400 }); }
   const code = cleanRef(body.code);
-  const key = String(body.key ?? "");
+  const key = String(body.key ?? "").trim();
   const fail = async () => { await wait(600); return NextResponse.json({ error: "invalid" }, { status: 401 }); };
   if (!code || !key) return fail();
 
   const supabase = supabaseServer();
   if (!supabase) return NextResponse.json({ error: "not_configured" }, { status: 503 });
 
-  const adminKey = process.env.PARTNER_ADMIN_KEY;
+  const adminKey = (process.env.PARTNER_ADMIN_KEY || "").trim();
   const isAdmin = code === "admin" && adminKey && same(key, adminKey);
 
   if (isAdmin) {
