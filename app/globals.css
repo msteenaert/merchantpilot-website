@@ -614,3 +614,7 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 .sl-b button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:1.2rem;cursor:pointer}
 .sl-b button:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
 @media(min-width:901px){.sl-t.ap-g{grid-template-columns:none}}
+
+.sl-t.rv-sl{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;margin-top:0}
+.sl-t.rv-sl::-webkit-scrollbar{display:none}
+.sl-t.rv-sl>.rv{flex:0 0 min(360px,82vw);scroll-snap-align:start}

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Slider from "@/components/Slider";
 import { content } from "@/lib/content";
 import { money, waLink, waIsLive, TRUST } from "@/lib/site";
 import HeroPlatforms from "@/components/HeroPlatforms";
@@ -118,7 +119,7 @@ export default async function Home({ params }) {
       <section className="soft">
         <div className="w">
           <div className="head"><h2>{c.reviews.title}</h2></div>
-          <div className="g3">
+          <Slider className="rv-sl">
             {c.reviews.items.map(([name, store, quote], i) => (
               <figure className="card rv" key={i}>
                 <div className="rvh">
@@ -129,7 +130,7 @@ export default async function Home({ params }) {
                 <span className="rvm">{store}</span>
               </figure>
             ))}
-          </div>
+          </Slider>
         </div>
       </section>
 
