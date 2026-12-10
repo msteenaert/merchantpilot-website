@@ -50,17 +50,6 @@ export default async function Partners({ params }) {
         </div>
       </section>
 
-      <section>
-        <div className="w">
-          <div className="head c"><h2>{p.whoTitle}</h2><p>{p.whoText}</p></div>
-          <div className="tg-g ctr">
-            {p.who.map(([t, d], i) => (
-              <div className="tg-c" key={t}><span className="tg-i"><Icon name={whoIcons[i]} /></span><h3>{t}</h3><p>{d}</p></div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="soft" id="commission">
         <div className="w">
           <div className="head"><h2>{p.commTitle}</h2><p>{p.commText}</p></div>
@@ -87,17 +76,6 @@ export default async function Partners({ params }) {
                 <p>{text}</p>
                 <div className="pm-b"><a className={"btn " + (feat ? "btn-m" : "btn-d")} href="#apply">{p.optBtn}</a></div>
               </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section>
-        <div className="w">
-          <div className="head c"><h2>{p.whyTitle}</h2></div>
-          <div className="tg-g" style={{ "--tg": 3 }}>
-            {p.why.map(([t, d], i) => (
-              <div className="tg-c" key={t}><span className="tg-i"><Icon name={whyIcons[i]} /></span><h3>{t}</h3><p>{d}</p></div>
             ))}
           </div>
         </div>
