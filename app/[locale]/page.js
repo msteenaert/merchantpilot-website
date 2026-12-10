@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Slider from "@/components/Slider";
+import PartnerStrip from "@/components/PartnerStrip";
 import { content } from "@/lib/content";
 import { money, waLink, waIsLive, TRUST } from "@/lib/site";
 import HeroPlatforms from "@/components/HeroPlatforms";
@@ -133,6 +134,8 @@ export default async function Home({ params }) {
           </Slider>
         </div>
       </section>
+
+      <PartnerStrip locale={locale} title={locale === "nl" ? "Met wie we samenwerken" : "Who we work with"} />
 
       <section>
         <div className="w">
