@@ -5,6 +5,7 @@ import PartnerPortal from "@/components/PartnerPortal";
 import Faq from "@/components/Faq";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
+import PartnerStrip from "@/components/PartnerStrip";
 
 export async function generateMetadata({ params }) {
   const { locale } = await params;
@@ -31,6 +32,8 @@ export default async function Partners({ params }) {
           <p className="prh-l"><a href="#portal">{locale === "nl" ? "Al partner? Bekijk je dashboard" : "Already a partner? View your dashboard"}</a></p>
         </div>
       </section>
+
+      <PartnerStrip locale={locale} title={locale === "nl" ? "Met wie we samenwerken" : "Who we work with"} />
 
       <section id="how">
         <div className="w hw">
