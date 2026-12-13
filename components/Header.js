@@ -19,6 +19,7 @@ export default function Header({ locale }) {
           <ul>
             {h.nav.map((l, i) => <li key={l}><Link href={links[i]}>{l}</Link></li>)}
             <li><Cta href={waLink(locale, h.chat.wa)} className="btn btn-m">{h.cta}</Cta></li>
+            <li className="mlang"><LangSwitch locale={locale} /></li>
           </ul>
         </details>
         <div className="hr">

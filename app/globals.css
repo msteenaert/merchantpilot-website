@@ -695,3 +695,10 @@ main{background:#fff}
 .hb b{font-weight:700;color:var(--mint)}
 .hf .w>div:first-child>.hb,.ah-l>.hb{align-self:center;justify-self:center}
 }
+
+/* phone: language switch moves into the menu so the logo stays centred */
+.mlang{display:none}
+@media(max-width:700px){
+.hdr .hr{display:none}
+.mlang{display:block;padding:6px 10px 2px}.mlang .lang{display:inline-flex}
+}
