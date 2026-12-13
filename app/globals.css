@@ -649,3 +649,22 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 .ah-g>.ah-v{margin-left:auto;margin-right:auto}
 }
 main{background:#fff}
+
+/* ===== phone layout (like Ecomflows): centred hero, left-aligned cards ===== */
+@media(max-width:900px){
+.hf,.ah{text-align:center}
+.hf .w>:nth-child(2),.ah-g>.ah-v{text-align:left}
+.hf p,.ah p{margin-left:auto;margin-right:auto}
+.hf-b,.ah-b{justify-content:center}
+.hf-b .btn,.ah-b .btn{flex:1 1 100%;justify-content:center;text-align:center}
+.hf-tr,.hf .trust,.ah .trust{flex-direction:column;align-items:center;gap:10px;text-align:center}
+.hf-tr .hf-rt,.hf .tr-rt,.ah .tr-rt{justify-content:center}
+.hf-tr .hf-sr{margin:0 auto}
+.hf h1,.ah h1{margin-left:auto;margin-right:auto}
+}
+@media(max-width:520px){
+.tg-c{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:4px;align-items:start;text-align:left;padding:20px}
+.tg-i{grid-row:1/4;width:48px;height:48px;border-radius:13px}.tg-i svg{width:24px;height:24px}
+.tg-c h3{font-size:1.05rem;align-self:center}
+.ask-who{display:none}
+}
