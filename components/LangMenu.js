@@ -13,13 +13,12 @@ export default function LangMenu({ locale }) {
     document.addEventListener("click", close);
     return () => document.removeEventListener("click", close);
   }, []);
-  const flag = (l) => (l === "nl" ? "🇳🇱" : "🇬🇧");
-  return (
+    return (
     <details className="lm" ref={ref}>
-      <summary aria-label="Language"><span aria-hidden="true">{flag(locale)}</span><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg></summary>
+      <summary aria-label="Language"><span>{locale.toUpperCase()}</span><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" /></svg></summary>
       <div className="lm-p">
-        <Link href={`/nl${rest}`} className={locale === "nl" ? "on" : ""}><span aria-hidden="true">🇳🇱</span> Nederlands</Link>
-        <Link href={`/en${rest}`} className={locale === "en" ? "on" : ""}><span aria-hidden="true">🇬🇧</span> English</Link>
+        <Link href={`/nl${rest}`} className={locale === "nl" ? "on" : ""}><em>NL</em>Nederlands</Link>
+        <Link href={`/en${rest}`} className={locale === "en" ? "on" : ""}><em>EN</em>English</Link>
       </div>
     </details>
   );
