@@ -1,7 +1,7 @@
 :root{--navy:#10253D;--navy2:#0B1B2E;--mint:#66D9C1;--mint-d:#1F9C85;--ink:#10253D;--mute:#5B6B7C;--soft:#F3F7FA;--line:#E3E9EF;--on-navy:#C9D6E3}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;background:#10253D}
-body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#10253D;line-height:1.55}
 a{color:inherit}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}
 .w{max-width:1160px;margin:0 auto;padding:0 24px}
@@ -648,3 +648,4 @@ section.lgs{padding:44px 0 48px;background:var(--navy2);border-top:1px solid rgb
 .hf .w>div:first-child>.trust,.hf .w>div:first-child>.hf-tr,.ah-l>.trust{order:2;margin-top:28px}
 .ah-g>.ah-v{margin-left:auto;margin-right:auto}
 }
+main{background:#fff}
