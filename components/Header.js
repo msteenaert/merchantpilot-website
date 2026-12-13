@@ -4,6 +4,7 @@ import { home } from "@/lib/home";
 import { waLink } from "@/lib/site";
 import Cta from "./Cta";
 import MobileMenu from "./MobileMenu";
+import LangMenu from "./LangMenu";
 import { content } from "@/lib/content";
 
 export default function Header({ locale }) {
@@ -44,11 +45,11 @@ export default function Header({ locale }) {
             <li className="mh">{f.company}</li>
             {groups[1].map(([t, hr]) => <li key={t}><Link href={hr}>{t}</Link></li>)}
             <li className="mcta"><Cta href={waLink(locale, h.chat.wa)} className="btn btn-m">{h.cta}</Cta></li>
-            <li className="mlang"><LangSwitch locale={locale} /></li>
           </ul>
         </MobileMenu>
         <div className="hr">
           <LangSwitch locale={locale} />
+          <LangMenu locale={locale} />
           <Cta href={waLink(locale, h.chat.wa)} className="btn btn-m" >{h.cta}</Cta>
         </div>
       </div>
