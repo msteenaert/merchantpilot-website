@@ -668,3 +668,11 @@ main{background:#fff}
 .tg-c h3{font-size:1.05rem;align-self:center}
 .ask-who{display:none}
 }
+
+/* phone: calmer header like Ecomflows - no hero picture, one button */
+@media(max-width:700px){
+.hf .w>:nth-child(2),.ah-g>.ah-v{display:none}
+.hf-b .btn-o,.ah-b .btn-o{display:none}
+.hf-tr,.hf .trust,.ah .trust{margin-top:28px}
+.hf{padding:40px 0 44px}.ah{padding:40px 0 44px}
+}
