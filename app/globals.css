@@ -659,7 +659,7 @@ main{background:#fff}
 .hf-b .btn,.ah-b .btn{flex:1 1 100%;justify-content:center;text-align:center}
 .hf-tr,.hf .trust,.ah .trust{flex-direction:column;align-items:center;gap:10px;text-align:center}
 .hf-tr .hf-rt,.hf .tr-rt,.ah .tr-rt{justify-content:center}
-.hf-tr .hf-sr{margin:0 auto}
+.hf-tr .hf-sr{margin:0}.hf-tt{text-align:center}
 .hf h1,.ah h1{margin-left:auto;margin-right:auto}
 }
 @media(max-width:520px){
