@@ -662,11 +662,6 @@ main{background:#fff}
 .hf-tr .hf-sr{margin:0}.hf-tt{text-align:center}
 .hf h1,.ah h1{margin-left:auto;margin-right:auto}
 }
-@media(max-width:520px){
-.tg-c{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:4px;align-items:start;text-align:left;padding:20px}
-.tg-i{grid-row:1/4;width:48px;height:48px;border-radius:13px}.tg-i svg{width:24px;height:24px}
-.tg-c h3{font-size:1.05rem;align-self:center}
-}
 
 /* phone: calmer header like Ecomflows - no hero picture, one button */
 @media(max-width:700px){
@@ -701,4 +696,17 @@ main{background:#fff}
 @media(max-width:700px){
 .hdr .hr{display:none}
 .mlang{display:block;padding:6px 10px 2px}.mlang .lang{display:inline-flex}
+}
+
+/* menu (phone and tablet): full-width panel with headings */
+@media(max-width:1100px){
+.mnav ul{position:fixed;left:0;right:0;top:76px;bottom:0;margin:0;border:0;border-radius:0;background:var(--navy);padding:8px 24px 40px;overflow-y:auto;gap:0;min-width:0;z-index:60}
+.mnav li.mh{margin:22px 0 4px;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mint)}
+.mnav li:not(.mh):not(.mcta):not(.mlang) a{font-size:1.08rem;color:#fff;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.mnav li.mcta{margin-top:26px}.mnav li.mcta .btn{margin:0}
+.mlang{padding:18px 0 0;text-align:center}.mlang .lang{display:inline-flex}
+html.menu-open{overflow:hidden}
+}
+@media(max-width:700px){
+.ftr .ft-col:nth-child(-n+2){display:none}
 }
