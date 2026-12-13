@@ -6,6 +6,7 @@ import HeroPlatforms from "@/components/HeroPlatforms";
 import ChatCta from "@/components/ChatCta";
 import Icon from "@/components/Icon";
 import TrustRow from "@/components/TrustRow";
+import HeroBadge from "@/components/HeroBadge";
 import Faq from "@/components/Faq";
 
 function Cta({ href, className, children }) {
@@ -25,6 +26,7 @@ export default async function Home({ params }) {
       <section className="hf">
         <div className="w">
           <div>
+            <HeroBadge locale={locale} />
             <span className="hf-k"><i></i>{c.hero.kicker}</span>
             <h1>{c.hero.title}</h1>
             <div className="hf-b">

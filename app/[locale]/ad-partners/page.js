@@ -2,6 +2,7 @@ import { ads } from "@/lib/pages";
 import { waLink } from "@/lib/site";
 import { content } from "@/lib/content";
 import TrustRow from "@/components/TrustRow";
+import HeroBadge from "@/components/HeroBadge";
 import Faq from "@/components/Faq";
 import WhoBadge from "@/components/WhoBadge";
 import Cta from "@/components/Cta";
@@ -46,6 +47,7 @@ export default async function AdPartners({ params }) {
       <section className="ah">
         <div className="w ah-g">
           <div className="ah-l">
+            <HeroBadge locale={locale} />
             <p className="ah-k">{a.hero.kicker}</p>
             <h1>{a.hero.title}</h1>
             <div className="ah-b">

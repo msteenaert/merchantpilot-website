@@ -1,6 +1,7 @@
 import { pricing } from "@/lib/pages";
 import { money, waLink, payLink, PROMO, promoActive } from "@/lib/site";
 import TrustRow from "@/components/TrustRow";
+import HeroBadge from "@/components/HeroBadge";
 import Faq from "@/components/Faq";
 import WhoBadge from "@/components/WhoBadge";
 import Cta from "@/components/Cta";
@@ -30,6 +31,7 @@ export default async function Pricing({ params }) {
       <section className="hf">
         <div className="w">
           <div>
+            <HeroBadge locale={locale} />
             <span className="hf-k"><i></i>{p.hero.kicker}</span>
             <h1>{p.hero.title}</h1>
             <p style={{ color: "var(--on-navy)", fontSize: "1.15rem", margin: "20px 0 0", maxWidth: 520 }}>{p.hero.text}</p>

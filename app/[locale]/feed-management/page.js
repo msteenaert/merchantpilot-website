@@ -10,6 +10,7 @@ import Icon from "@/components/Icon";
 import FeedVisual from "@/components/FeedVisual";
 import Reveal from "@/components/Reveal";
 import TrustRow from "@/components/TrustRow";
+import HeroBadge from "@/components/HeroBadge";
 import { content } from "@/lib/content";
 
 export async function generateMetadata({ params }) {
@@ -47,6 +48,7 @@ export default async function Feed({ params }) {
       <section className="hf">
         <div className="w">
           <div>
+            <HeroBadge locale={locale} />
             <span className="hf-k"><i></i>{x.kicker}</span>
             <h1>{p.hero.title}</h1>
             <p style={{ color: "var(--on-navy)", fontSize: "1.15rem", margin: "20px 0 0", maxWidth: 520 }}>{p.hero.text}</p>

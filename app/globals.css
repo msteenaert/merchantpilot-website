@@ -686,3 +686,12 @@ main{background:#fff}
 .ask-t p.sub{margin-left:auto;margin-right:auto}
 .ask-bt{justify-content:center}.ask-bt .btn{width:100%;justify-content:center;text-align:center}
 }
+
+/* phone header badge (like Ecomflows) */
+.hb{display:none}
+@media(max-width:700px){
+.hb{display:inline-flex;align-items:center;gap:9px;max-width:100%;box-sizing:border-box;padding:9px 16px;margin:0 0 22px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.04);color:var(--on-navy);font-size:.88rem;line-height:1.25;text-align:left}
+.hb i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.hb b{font-weight:700;color:var(--mint)}
+.hf .w>div:first-child>.hb,.ah-l>.hb{align-self:center;justify-self:center}
+}
