@@ -1,6 +1,6 @@
 :root{--navy:#10253D;--navy2:#0B1B2E;--mint:#66D9C1;--mint-d:#1F9C85;--ink:#10253D;--mute:#5B6B7C;--soft:#F3F7FA;--line:#E3E9EF;--on-navy:#C9D6E3}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:#10253D}
 body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
 a{color:inherit}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0}

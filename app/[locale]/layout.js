@@ -10,6 +10,8 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
+export const viewport = { themeColor: "#10253D", colorScheme: "light" };
+
 export async function generateMetadata({ params }) {
   const { locale } = await params;
   const nl = locale === "nl";
