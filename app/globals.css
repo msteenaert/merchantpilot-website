@@ -666,7 +666,6 @@ main{background:#fff}
 .tg-c{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;row-gap:4px;align-items:start;text-align:left;padding:20px}
 .tg-i{grid-row:1/4;width:48px;height:48px;border-radius:13px}.tg-i svg{width:24px;height:24px}
 .tg-c h3{font-size:1.05rem;align-self:center}
-.ask-who{display:none}
 }
 
 /* phone: calmer header like Ecomflows - no hero picture, one button */
@@ -675,4 +674,15 @@ main{background:#fff}
 .hf-b .btn-o,.ah-b .btn-o{display:none}
 .hf-tr,.hf .trust,.ah .trust{margin-top:28px}
 .hf{padding:40px 0 44px}.ah{padding:40px 0 44px}
+}
+
+/* phone: question block = Milan + text + one WhatsApp button, no chat picture; no top label */
+@media(max-width:700px){
+.hf-k,.ah-k,.prh-k{display:none}
+.ask .w>div:first-child{display:none}
+.ask-bt .btn-o{display:none}
+.ask-t{text-align:center}
+.ask-t .ask-who{margin-left:auto;margin-right:auto;text-align:left}
+.ask-t p.sub{margin-left:auto;margin-right:auto}
+.ask-bt{justify-content:center}.ask-bt .btn{width:100%;justify-content:center;text-align:center}
 }
