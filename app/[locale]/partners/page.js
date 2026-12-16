@@ -29,10 +29,9 @@ export default async function Partners({ params }) {
             <a className="btn btn-o" href="#how">{p.hero.btn2}</a>
           </div>
           <p className="prh-l"><a href="#portal">{locale === "nl" ? "Al partner? Bekijk je dashboard" : "Already a partner? View your dashboard"}</a></p>
+          <PartnerStrip inHero locale={locale} title={locale === "nl" ? "Met wie we samenwerken" : "Who we work with"} />
         </div>
       </section>
-
-      <PartnerStrip locale={locale} title={locale === "nl" ? "Met wie we samenwerken" : "Who we work with"} />
 
       <section id="how">
         <div className="w hw">
