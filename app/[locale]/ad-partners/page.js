@@ -56,15 +56,24 @@ export default async function AdPartners({ params }) {
             </div>
             <TrustRow line={c.hero.trustLine} sub={c.hero.trustSub} />
           </div>
-          <div className="ah-v">
-            <svg className="ah-ln" viewBox="0 0 100 92" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="13" x2="50" y2="46" /><line x1="82" y1="13" x2="50" y2="46" /><line x1="18" y1="79" x2="50" y2="46" /><line x1="82" y1="79" x2="50" y2="46" /></svg>
-            {a.channels.slice(0, 4).map(([id, name, tag], i) => (
-              <div className={"ah-t ah-t" + (i + 1)} key={id}>
-                <div className="ah-lg"><img src={logo(id)} alt={name} /></div>
-                <div className="ah-tg">{tag}</div>
+          <div className="ah-v ah-v2">
+            <div className="ah-d">
+              <div className="ah-dh">
+                <span className="ah-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
+                <div><b>{a.hero.dealTitle}</b><small>{a.hero.hubSub}</small></div>
               </div>
-            ))}
-            <div className="ah-hub"><b>{a.hero.hubTitle}</b><small>{a.hero.hubSub}</small></div>
+              {a.channels.slice(0, 4).map(([id, name, tag]) => (
+                <div className="ah-dr" key={id}>
+                  <span className="ah-dl"><img src={logo(id)} alt={name} /></span>
+                  <span className="ah-dt">{tag}</span>
+                  <em className="ah-pill">{a.hero.dealPill}</em>
+                </div>
+              ))}
+              <div className="ah-gr">
+                <span className="ah-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <b>{a.hero.growTitle}</b>
+              </div>
+            </div>
           </div>
         </div>
       </section>

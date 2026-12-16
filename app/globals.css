@@ -724,3 +724,22 @@ html.menu-open .wf{display:none}
 .ps-h .ps-g{gap:12px;padding-right:12px}
 .ps-h .ps-t{width:170px;height:48px;background:none;border-radius:0;padding:0 18px}
 .ps-h .ps-t img{max-height:30px;max-width:128px;filter:brightness(0) invert(1);opacity:.92}
+
+/* ad partners header: advantage card (discount + scaling) */
+.ah-v2{aspect-ratio:auto;max-width:460px}
+.ah-d{background:linear-gradient(180deg,#17304d,#12294a);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px;box-shadow:0 30px 70px rgba(0,0,0,.35);color:#fff}
+.ah-dh{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ah-dh b{display:block;font-size:1.02rem}.ah-dh small{display:block;font-size:.8rem;color:var(--mint)}
+.ah-ok{flex:none;width:38px;height:38px;border-radius:50%;background:rgba(102,217,193,.15);display:grid;place-items:center}
+.ah-ok svg{width:20px;height:20px;fill:none;stroke:var(--mint);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ah-dr{display:flex;align-items:center;gap:12px;padding:10px;margin-top:8px;border-radius:14px;background:rgba(255,255,255,.05)}
+.ah-dl{flex:none;width:112px;height:44px;background:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.ah-dl img{max-height:26px;max-width:84px;width:auto;height:auto;object-fit:contain}
+.ah-dt{flex:1;min-width:0;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-navy)}
+.ah-pill{flex:none;font-style:normal;font-size:.74rem;font-weight:800;color:var(--navy);background:var(--mint);padding:6px 11px;border-radius:99px;white-space:nowrap}
+.ah-gr{display:flex;align-items:flex-end;gap:14px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12)}
+.ah-gr b{font-size:.95rem;padding-bottom:2px}
+.ah-bars{flex:none;display:flex;align-items:flex-end;gap:6px;height:46px}
+.ah-bars i{display:block;width:12px;border-radius:4px 4px 0 0;background:linear-gradient(180deg,var(--mint),rgba(102,217,193,.35))}
+.ah-bars i:nth-child(1){height:30%}.ah-bars i:nth-child(2){height:52%}.ah-bars i:nth-child(3){height:76%}.ah-bars i:nth-child(4){height:100%}
+@media(max-width:900px){.ah-v2{max-width:440px}}
