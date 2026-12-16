@@ -81,10 +81,10 @@ export default async function AdPartners({ params }) {
               <div className="ah-fw">
                 <ol className="ah-fl">
                   {flow.steps.map(([id, nm, tag, txt]) => {
-                    const glyph = { google: "G", meta: "f", pinterest: "P" }[id];
+                    const mark = { google: "/logos/ic-google.png", meta: "/logos/ic-meta.png", pinterest: "/logos/ic-pinterest.png" }[id];
                     return (
                       <li key={id}>
-                        <span className="ah-ic" aria-hidden="true">{glyph || <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="M4 7.5l8 6 8-6" /></svg>}</span>
+                        <span className="ah-ic" aria-hidden="true">{mark ? <img src={mark} alt="" /> : <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="M4 7.5l8 6 8-6" /></svg>}</span>
                         <div className="ah-fx"><b>{nm}<em>{tag}</em></b><span>{txt}</span></div>
                       </li>
                     );
