@@ -32,7 +32,7 @@ export default function ContactForm({ locale, t }) {
           {t.businessOptions.map((x) => <option key={x} value={x}>{x}</option>)}
         </select>
       </label>
-      <input className="hp" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+      <input className="hp" name="hp_extra" tabIndex={-1} autoComplete="off" data-lpignore="true" data-1p-ignore="true" aria-hidden="true" />
       <button className="btn btn-d" type="submit" disabled={state === "sending"}>
         {state === "sending" ? t.sending : t.send}
       </button>

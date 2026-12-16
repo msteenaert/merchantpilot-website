@@ -11,8 +11,8 @@ export async function POST(req) {
   let body;
   try { body = await req.json(); } catch { return NextResponse.json({ error: "bad_json" }, { status: 400 }); }
 
-  // Honeypot: bots fill this field, people do not.
-  if (body.company) return NextResponse.json({ ok: true });
+  // Honeypot: bots fill this field, people do not. (Named hp_extra: a field called "company" got filled by browser autofill and real requests were dropped.)
+  if (body.hp_extra) return NextResponse.json({ ok: true });
 
   // "contact" is a phone number or an email address. The partner form still sends "email".
   const contact = clip(body.contact || body.email, 200);
