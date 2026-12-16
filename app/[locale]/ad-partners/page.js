@@ -41,6 +41,25 @@ export default async function AdPartners({ params }) {
   const deal = deals(locale);
   const t = P[locale];
   const c = content[locale];
+  const flow = locale === "nl" ? {
+    title: "Eén webshop, vier kanalen die elkaar versterken",
+    steps: [
+      ["pinterest", "Pinterest", "Ontdekken", "Wekt interesse met inspirerende producten"],
+      ["meta", "Facebook", "Bereiken", "Houdt je merk in beeld bij die bezoekers"],
+      ["google", "Google", "Zoeken", "Vangt mensen op die klaar zijn om te kopen"],
+      ["ecomflows", "E-mail", "Behouden", "Brengt kopers terug voor een volgende bestelling"],
+    ],
+    loop: "Elke ronde vergroot je bereik",
+  } : {
+    title: "One store, four channels that strengthen each other",
+    steps: [
+      ["pinterest", "Pinterest", "Discover", "Sparks interest with inspiring products"],
+      ["meta", "Facebook", "Reach", "Keeps your brand in front of those visitors"],
+      ["google", "Google", "Search", "Catches people who are ready to buy"],
+      ["ecomflows", "Email", "Retain", "Brings buyers back for their next order"],
+    ],
+    loop: "Every round widens your reach",
+  };
 
   return (
     <>
@@ -57,19 +76,25 @@ export default async function AdPartners({ params }) {
             <TrustRow line={c.hero.trustLine} sub={c.hero.trustSub} />
           </div>
           <div className="ah-v ah-v2">
-            <div className="ah-s">
-              {["google", "meta", "pinterest", "ecomflows"].map((id) => {
-                const nm = { google: "Google", meta: "Facebook", pinterest: "Pinterest", ecomflows: locale === "nl" ? "E-mail" : "Email" }[id];
-                const glyph = { google: "G", meta: "f", pinterest: "P" }[id];
-                return (
-                  <div className="ah-st" key={id}>
-                    <span className="ah-ic" aria-hidden="true">{glyph || <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="M4 7.5l8 6 8-6" /></svg>}</span>
-                    <b>{nm}</b>
-                  </div>
-                );
-              })}
+            <div className="ah-f">
+              <p className="ah-ft">{flow.title}</p>
+              <div className="ah-fw">
+                <ol className="ah-fl">
+                  {flow.steps.map(([id, nm, tag, txt]) => {
+                    const glyph = { google: "G", meta: "f", pinterest: "P" }[id];
+                    return (
+                      <li key={id}>
+                        <span className="ah-ic" aria-hidden="true">{glyph || <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="M4 7.5l8 6 8-6" /></svg>}</span>
+                        <div className="ah-fx"><b>{nm}<em>{tag}</em></b><span>{txt}</span></div>
+                      </li>
+                    );
+                  })}
+                </ol>
+                <span className="ah-lp" aria-hidden="true"></span>
+              </div>
+              <p className="ah-fc">{flow.loop}</p>
+              <p className="ah-sn"><span>{a.hero.dealPill}</span> {locale === "nl" ? "via onze partners" : "through our partners"}</p>
             </div>
-            <p className="ah-sn"><span>{a.hero.dealPill}</span> {locale === "nl" ? "via onze partners" : "through our partners"}</p>
           </div>
         </div>
       </section>
