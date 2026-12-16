@@ -1,8 +1,6 @@
 import Link from "next/link";
 
 const PARTNERS = [
-  ["Marketing Storm", "/agencies/storm.png"],
-  ["MediaGrow", "/agencies/mediagrow.png"],
   ["Pinscale", "/agencies/ps.png"],
   ["Ecomflows", "/agencies/ecomflows.png"],
 ];

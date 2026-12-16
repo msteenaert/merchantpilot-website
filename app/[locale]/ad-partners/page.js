@@ -13,8 +13,8 @@ export async function generateMetadata({ params }) {
   return { title: locale === "nl" ? "Advertentiepartners | MerchantPilot" : "Ad partners | MerchantPilot" };
 }
 
-const agency = { google: "/agencies/storm.png", meta: "/agencies/mediagrow.png", pinterest: "/agencies/ps.png", ecomflows: "/agencies/ecomflows.png" };
-// Deal blocks per partner. Google (Storm) is real; Meta and Pinterest still use placeholder numbers.
+const agency = { pinterest: "/agencies/ps.png", ecomflows: "/agencies/ecomflows.png" };
+// Deal blocks per partner (placeholder numbers).
 const P = {
   en: { was: "Normally", now: "Via MerchantPilot", month: "per month", fee: "+ 8% ad fee" },
   nl: { was: "Normaal", now: "Via MerchantPilot", month: "per maand", fee: "+ 8% advertentiekosten" },
@@ -42,20 +42,16 @@ export default async function AdPartners({ params }) {
   const t = P[locale];
   const c = content[locale];
   const flow = locale === "nl" ? {
-    title: "Eén webshop, vier kanalen die elkaar versterken",
+    title: "Advertenties en e-mail die elkaar versterken",
     steps: [
       ["pinterest", "Pinterest", "Ontdekken", "Wekt interesse met inspirerende producten"],
-      ["meta", "Facebook", "Bereiken", "Houdt je merk in beeld bij die bezoekers"],
-      ["google", "Google", "Zoeken", "Vangt mensen op die klaar zijn om te kopen"],
       ["ecomflows", "E-mail", "Behouden", "Brengt kopers terug voor een volgende bestelling"],
     ],
     loop: "Elke ronde vergroot je bereik",
   } : {
-    title: "One store, four channels that strengthen each other",
+    title: "Ads and email that strengthen each other",
     steps: [
       ["pinterest", "Pinterest", "Discover", "Sparks interest with inspiring products"],
-      ["meta", "Facebook", "Reach", "Keeps your brand in front of those visitors"],
-      ["google", "Google", "Search", "Catches people who are ready to buy"],
       ["ecomflows", "Email", "Retain", "Brings buyers back for their next order"],
     ],
     loop: "Every round widens your reach",
