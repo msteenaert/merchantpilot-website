@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   return { title: locale === "nl" ? "Advertentiepartners | MerchantPilot" : "Ad partners | MerchantPilot" };
 }
 
-const agency = { pinterest: "/agencies/ps.png", ecomflows: "/agencies/ecomflows.png" };
+const agency = { meta: "/agencies/mediagrow.png", pinterest: "/agencies/ps.png", ecomflows: "/agencies/ecomflows.png" };
 // Deal blocks per partner (placeholder numbers).
 const P = {
   en: { was: "Normally", now: "Via MerchantPilot", month: "per month", fee: "+ 8% ad fee" },
@@ -45,6 +45,7 @@ export default async function AdPartners({ params }) {
     title: "Advertenties en e-mail die elkaar versterken",
     steps: [
       ["pinterest", "Pinterest", "Ontdekken", "Wekt interesse met inspirerende producten"],
+      ["meta", "Facebook", "Bereiken", "Houdt je merk in beeld bij die bezoekers"],
       ["ecomflows", "E-mail", "Behouden", "Brengt kopers terug voor een volgende bestelling"],
     ],
     loop: "Elke ronde vergroot je bereik",
@@ -52,6 +53,7 @@ export default async function AdPartners({ params }) {
     title: "Ads and email that strengthen each other",
     steps: [
       ["pinterest", "Pinterest", "Discover", "Sparks interest with inspiring products"],
+      ["meta", "Facebook", "Reach", "Keeps your brand in front of those visitors"],
       ["ecomflows", "Email", "Retain", "Brings buyers back for their next order"],
     ],
     loop: "Every round widens your reach",
