@@ -57,28 +57,19 @@ export default async function AdPartners({ params }) {
             <TrustRow line={c.hero.trustLine} sub={c.hero.trustSub} />
           </div>
           <div className="ah-v ah-v2">
-            <div className="ah-d">
-              <div className="ah-dh">
-                <span className="ah-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
-                <div><b>{a.hero.dealTitle}</b><small>{a.hero.hubSub}</small></div>
-              </div>
-              {["ecomflows", "meta", "pinterest", "google"].map((id) => {
-                const tag = a.channels.find((c) => c[0] === id)[2];
+            <div className="ah-s">
+              {["google", "meta", "pinterest", "ecomflows"].map((id) => {
                 const nm = { google: "Google", meta: "Facebook", pinterest: "Pinterest", ecomflows: locale === "nl" ? "E-mail" : "Email" }[id];
                 const glyph = { google: "G", meta: "f", pinterest: "P" }[id];
                 return (
-                  <div className="ah-dr" key={id}>
+                  <div className="ah-st" key={id}>
                     <span className="ah-ic" aria-hidden="true">{glyph || <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="M4 7.5l8 6 8-6" /></svg>}</span>
-                    <span className="ah-nm">{nm}<small>{tag}</small></span>
-                    <em className="ah-pill">{a.hero.dealPill}</em>
+                    <b>{nm}</b>
                   </div>
                 );
               })}
-              <div className="ah-gr">
-                <span className="ah-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-                <b>{a.hero.growTitle}</b>
-              </div>
             </div>
+            <p className="ah-sn"><span>{a.hero.dealPill}</span> {locale === "nl" ? "via onze partners" : "through our partners"}</p>
           </div>
         </div>
       </section>

@@ -748,3 +748,12 @@ html.menu-open .wf{display:none}
 .ah-ic svg{width:21px;height:21px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ah-nm{flex:1;min-width:0;font-weight:700;font-size:1rem;color:#fff;line-height:1.2}
 .ah-nm small{display:block;margin-top:2px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--on-navy)}
+
+/* ad partners header: simple 4 channels + one line */
+.ah-s{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ah-st{display:flex;align-items:center;gap:14px;padding:20px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.ah-st b{font-size:1.05rem;color:#fff}
+.ah-st .ah-ic{width:44px;height:44px}
+.ah-sn{margin:18px 0 0;text-align:center;color:var(--on-navy);font-size:1rem}
+.ah-sn span{display:inline-block;margin-right:4px;padding:7px 14px;border-radius:99px;background:var(--mint);color:var(--navy);font-weight:800}
+@media(max-width:520px){.ah-st{padding:16px;gap:10px}}
