@@ -18,7 +18,7 @@ const T = {
       prices: [["GMC-opzet", 349], ["Herstel na schorsing", 449]],
       note: "Daarnaast betaal je MediaGrow $300 per maand en 3,4% top-up fee. Dat loopt rechtstreeks via MediaGrow.",
       btn: "Start via WhatsApp",
-      wa: (n, p) => `Hoi, ik wil graag de snelle route via MediaGrow voor: ${n} (€${p} excl. btw).`,
+      wa: "Hoi, ik wil graag de snelle route via MediaGrow. Ik heb hulp nodig met: ",
     },
     own: {
       badge: "Eigen account",
@@ -32,7 +32,7 @@ const T = {
       prices: [["GMC-opzet incl. store en feed", 500], ["Herstel na schorsing", 600]],
       note: "",
       btn: "Start via WhatsApp",
-      wa: (n, p) => `Hoi, ik wil graag op mijn eigen account starten met: ${n} (€${p} excl. btw).`,
+      wa: "Hoi, ik wil graag op mijn eigen account starten. Ik heb hulp nodig met: ",
     },
     excl: "excl. btw",
     help: "Twijfel je? Stuur ons een bericht, dan kiezen we samen de beste route.",
@@ -55,7 +55,7 @@ const T = {
       prices: [["GMC setup", 349], ["Suspension recovery", 449]],
       note: "On top of that you pay MediaGrow $300 per month and a 3.4% top-up fee. This is paid directly to MediaGrow.",
       btn: "Start via WhatsApp",
-      wa: (n, p) => `Hi, I'd like the fast route via MediaGrow for: ${n} (€${p} excl. VAT).`,
+      wa: "Hi, I'd like the fast route via MediaGrow. I need help with: ",
     },
     own: {
       badge: "Own account",
@@ -69,7 +69,7 @@ const T = {
       prices: [["GMC setup incl. store and feed", 500], ["Suspension recovery", 600]],
       note: "",
       btn: "Start via WhatsApp",
-      wa: (n, p) => `Hi, I'd like to start on my own account with: ${n} (€${p} excl. VAT).`,
+      wa: "Hi, I'd like to start on my own account. I need help with: ",
     },
     excl: "excl. VAT",
     help: "Not sure? Send us a message and we'll pick the best route together.",
@@ -95,9 +95,7 @@ function Card({ d, locale, excl, fast }) {
       </div>
       {d.note ? <p className="rc-n">{d.note}</p> : null}
       <div className="rc-btns">
-        {d.prices.map(([n, p]) => (
-          <Cta key={n} className={"btn " + (fast ? "btn-m" : "btn-d")} href={waLink(locale, d.wa(n, p))}>{d.prices.length > 1 ? `${d.btn}: ${n}` : d.btn}</Cta>
-        ))}
+        <Cta className={"btn " + (fast ? "btn-m" : "btn-d")} href={waLink(locale, d.wa)}>{d.btn}</Cta>
       </div>
     </article>
   );
