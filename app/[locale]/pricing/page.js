@@ -6,6 +6,7 @@ import Faq from "@/components/Faq";
 import WhoBadge from "@/components/WhoBadge";
 import Cta from "@/components/Cta";
 import Tabs from "@/components/Tabs";
+import RouteChoice from "@/components/RouteChoice";
 import FlowHero from "@/components/FlowHero";
 import { content } from "@/lib/content";
 
@@ -41,6 +42,8 @@ export default async function Pricing({ params }) {
           <FlowHero locale={locale} />
         </div>
       </section>
+
+      <RouteChoice locale={locale} />
 
       <section id="packages">
         <div className="w">
