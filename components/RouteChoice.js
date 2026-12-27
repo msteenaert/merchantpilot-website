@@ -8,12 +8,13 @@ const T = {
     fast: {
       badge: "Snelst",
       name: "Snelle route via MediaGrow",
-      lead: "Je werkt via een MediaGrow Google-account met persoonlijke begeleiding. Meestal binnen een dag geregeld en bijna altijd goedgekeurd.",
+      lead: "Je werkt via een MediaGrow Google-account met persoonlijke begeleiding. Soms al binnen een dag geregeld, met ongeveer 95% slagingspercentage.",
       points: [
         "Hulp bij onboarding: ads-account, GMC en tracking",
         "Beleidskwesties en schorsingen",
         "Tech- en adminproblemen",
         "Een accountmanager voor je prestaties",
+        "Met garantie: 1 week op GMC-opzet, 14 dagen bij herstel",
       ],
       prices: [["GMC-opzet", 349], ["Herstel na schorsing", 449]],
       note: "Daarnaast betaal je MediaGrow $300 per maand en 3,4% top-up fee. Dat loopt rechtstreeks via MediaGrow.",
@@ -45,12 +46,13 @@ const T = {
     fast: {
       badge: "Fastest",
       name: "Fast route via MediaGrow",
-      lead: "You work through a MediaGrow Google account with personal support. Usually sorted within a day and almost always approved.",
+      lead: "You work through a MediaGrow Google account with personal support. Sometimes sorted within a day, with a success rate of around 95%.",
       points: [
         "Help with onboarding: ads account, GMC and tracking",
         "Policy issues and suspensions",
         "Tech and admin issues",
         "An account manager for your performance",
+        "With guarantee: 1 week on GMC setup, 14 days on recovery",
       ],
       prices: [["GMC setup", 349], ["Suspension recovery", 449]],
       note: "On top of that you pay MediaGrow $300 per month and a 3.4% top-up fee. This is paid directly to MediaGrow.",
