@@ -14,7 +14,6 @@ const T = {
         "Beleidskwesties en schorsingen",
         "Tech- en adminproblemen",
         "Een accountmanager voor je prestaties",
-        "Met garantie: 1 week op GMC-opzet, 14 dagen bij herstel",
       ],
       prices: [["GMC-opzet", 349], ["Herstel na schorsing", 449]],
       note: "Daarnaast betaal je MediaGrow $300 per maand en 3,4% top-up fee. Dat loopt rechtstreeks via MediaGrow.",
@@ -24,9 +23,10 @@ const T = {
     own: {
       badge: "Eigen account",
       name: "Op je eigen account",
-      lead: "Je behoudt je eigen Google-account en blijft volledig eigenaar. Eenmalige prijs, geen maandelijkse kosten aan ons.",
+      lead: "Onze eigen aanpak op jouw eigen Google-account. Ook hier komen de meeste aanvragen er goed doorheen, met persoonlijke begeleiding en garantie.",
       points: [
-        "Je account blijft van jou",
+        "Je account blijft van jou, jij blijft eigenaar",
+        "Met garantie: 1 week op GMC-opzet, 14 dagen bij herstel",
         "Eenmalige prijs, geen maandkosten aan ons",
         "Persoonlijke begeleiding via WhatsApp",
       ],
@@ -52,7 +52,6 @@ const T = {
         "Policy issues and suspensions",
         "Tech and admin issues",
         "An account manager for your performance",
-        "With guarantee: 1 week on GMC setup, 14 days on recovery",
       ],
       prices: [["GMC setup", 349], ["Suspension recovery", 449]],
       note: "On top of that you pay MediaGrow $300 per month and a 3.4% top-up fee. This is paid directly to MediaGrow.",
@@ -62,9 +61,10 @@ const T = {
     own: {
       badge: "Own account",
       name: "On your own account",
-      lead: "You keep your own Google account and stay the full owner. One-off price, no monthly costs to us.",
+      lead: "Our own proven approach on your own Google account. Here too, most applications get through, with personal support and a guarantee.",
       points: [
-        "Your account stays yours",
+        "Your account stays yours, you stay the owner",
+        "With guarantee: 1 week on GMC setup, 14 days on recovery",
         "One-off price, no monthly costs to us",
         "Personal support via WhatsApp",
       ],
